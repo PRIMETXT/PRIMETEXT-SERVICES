@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeText Services | EBSU Student Support</title>
+    <meta name="description" content="PrimeText Services provides textbook, EBSU clearance, payment and student portal assistance.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-icon">P</span>
+                <span>PRIMETEXT <small>SERVICES</small></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Our Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">YOUR STUDENT SUPPORT PARTNER</span>
+
+            <h1>
+                Everything EBSU Students Need,
+                <span>In One Place.</span>
+            </h1>
+
+            <p>
+                From textbook purchases to online clearance,
+                school payments and student portal assistance,
+                PrimeText Services makes student life easier.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#services" class="btn primary-btn">Explore Services</a>
+
+                <a href="https://wa.me/2349138367952"
+                   class="btn secondary-btn"
+                   target="_blank" rel="noopener">
+                    Chat With Us
+                </a>
+            </div>
+
+            <div class="hero-note">
+                ✓ Easy process &nbsp; ✓ Convenient support &nbsp; ✓ Student-focused
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="hero-card">
+                <div class="hero-card-icon">📚</div>
+                <h3>Textbooks</h3>
+                <p>Get your academic materials.</p>
+            </div>
+
+            <div class="hero-card second-card">
+                <div class="hero-card-icon">🎓</div>
+                <h3>School Services</h3>
+                <p>Get assistance with EBSU processes.</p>
+            </div>
+
+            <div class="hero-card third-card">
+                <div class="hero-card-icon">💳</div>
+                <h3>Payments</h3>
+                <p>Payment process assistance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK INFORMATION -->
+    <section class="features">
+        <div>
+            <h3>📚 Textbook Sales</h3>
+            <p>Academic materials for students.</p>
+        </div>
+
+        <div>
+            <h3>🎓 Student Support</h3>
+            <p>Assistance with school processes.</p>
+        </div>
+
+        <div>
+            <h3>💬 WhatsApp Support</h3>
+            <p>Contact us conveniently.</p>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+
+        <div class="section-heading">
+            <span>WHAT WE OFFER</span>
+            <h2>Our Services</h2>
+            <p>Select the service you need and contact us directly on WhatsApp.</p>
+        </div>
+
+        <div class="service-controls">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search for a service..."
+                aria-label="Search services">
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="academic">Academic</button>
+                <button class="filter-btn" data-filter="payment">Payments</button>
+                <button class="filter-btn" data-filter="portal">Portal & IT</button>
+            </div>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card" data-category="academic">
+                <div class="service-icon">📚</div>
+                <span class="service-label">ACADEMIC</span>
+                <h3>Buying of Textbooks</h3>
+                <p>Get your textbooks and other essential academic materials.</p>
+                <a href="#" class="whatsapp-btn" data-service="Buying of Textbooks">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="portal">
+                <div class="service-icon">📋</div>
+                <span class="service-label">CLEARANCE</span>
+                <h3>EBSU Online Clearance</h3>
+                <p>Get assistance with your EBSU online clearance process.</p>
+                <a href="#" class="whatsapp-btn" data-service="EBSU Online Clearance">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="payment">
+                <div class="service-icon">🎓</div>
+                <span class="service-label">PAYMENTS</span>
+                <h3>School Fees Payment</h3>
+                <p>Get assistance with school fees payment enquiries.</p>
+                <a href="#" class="whatsapp-btn" data-service="School Fees Payment">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="payment">
+                <div class="service-icon">🧾</div>
+                <span class="service-label">ADMISSION</span>
+                <h3>Acceptance Fee</h3>
+                <p>Get help with acceptance fee payment enquiries.</p>
+                <a href="#" class="whatsapp-btn" data-service="Acceptance Fee">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="portal">
+                <div class="service-icon">🔐</div>
+                <span class="service-label">ACCOUNT ACCESS</span>
+                <h3>TENECE Password Retrieval</h3>
+                <p>Assistance with TENECE account password recovery.</p>
+                <a href="#" class="whatsapp-btn" data-service="TENECE Password Retrieval">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="portal">
+                <div class="service-icon">💻</div>
+                <span class="service-label">TECHNICAL SUPPORT</span>
+                <h3>JetMav Related Issues</h3>
+                <p>Get assistance with JetMav platform-related challenges.</p>
+                <a href="#" class="whatsapp-btn" data-service="JetMav Related Issues">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="payment">
+                <div class="service-icon">🏛️</div>
+                <span class="service-label">REMITA</span>
+                <h3>Treasury Sundry Fee</h3>
+                <p>Assistance with Remita Treasury Sundry Fee payments.</p>
+                <a href="#" class="whatsapp-btn" data-service="Remita Treasury Sundry Fee">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="academic">
+                <div class="service-icon">🔄</div>
+                <span class="service-label">ACADEMIC</span>
+                <h3>Change of Course Form</h3>
+                <p>Get assistance with the change of course form process.</p>
+                <a href="#" class="whatsapp-btn" data-service="Change of Course Form">
+                    Request Service →
+                </a>
+            </div>
+
+            <div class="service-card" data-category="payment">
+                <div class="service-icon">📄</div>
+                <span class="service-label">REMITA</span>
+                <h3>Alternative Placement Fee</h3>
+                <p>Get assistance with alternative placement fee enquiries.</p>
+                <a href="#" class="whatsapp-btn" data-service="Alternative Placement Fee">
+                    Request Service →
+                </a>
+            </div>
+
+        </div>
+
+        <p class="no-results" id="noResults" hidden>
+            No matching services found.
+        </p>
+
+        <p class="disclaimer">
+            Important: PrimeText Services provides assistance and guidance.
+            Always verify official payment details through EBSU before paying.
+            Never share your password, PIN or OTP.
+        </p>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <span>ABOUT PRIMETEXT</span>
+            <h2>Making Student Life Easier.</h2>
+
+            <p>
+                PrimeText Services is focused on providing convenient
+                academic and administrative support to students of
+                Ebonyi State University.
+            </p>
+
+            <p>
+                Whether you need textbooks, clearance assistance,
+                payment guidance or technical support, we are here
+                to make the process easier.
+            </p>
+
+            <a href="#services" class="btn primary-btn">View Our Services</a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Need Assistance?</h2>
+        <p>Contact PrimeText Services today. We are just one WhatsApp message away.</p>
+
+        <a href="https://wa.me/2349138367952"
+           class="btn contact-btn"
+           target="_blank" rel="noopener">
+            Chat on WhatsApp →
+        </a>
+
+        <p class="phone">WhatsApp: 09138367952</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">PRIMETEXT <span>SERVICES</span></div>
+        <p>Supporting EBSU Students, One Service at a Time.</p>
+        <p class="copyright">
+            © <span id="year"></span> PrimeText Services. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
